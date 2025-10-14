@@ -1,6 +1,5 @@
 import  CardTitleForm from "@/components/commons/CardTitleForm";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
-import NavigationLinkScreen from "@/components/commons/navigation-link-screen";
 import CardImage from "@/components/commons/CardImage";
 import RegisterForm from "@/components/commons/register-form";
 import ButtonNavigateHome from "@/components/commons/ButtonNavigateHome"
@@ -19,11 +18,11 @@ export default function SignUpPage(){
                 <CardContent> 
                   <RegisterForm />
 
-                  <NavigationLinkScreen
+                  {/* <NavigationLinkScreen
                     to="Ja tem uma conta?"
                     text="Faça login."
                     path="/signin?"
-                  />
+                  /> */}
 
                 </CardContent>
                                
